@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10152f">
+  <title>NEXUS</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+</head>
+<body>
+  <div id="app" class="show-abstract-background">
+    <div id="loading" class="loading">PREPARANDO NEXUS...</div>
+
+    <div id="abstractBackground" aria-hidden="true">
+        <span class="blob blob-one"></span>
+        <span class="blob blob-two"></span>
+        <span class="blob blob-three"></span>
+        <span class="blob blob-four"></span>
+        <span class="blob blob-five"></span>
+        <span class="blob blob-six"></span>
+    </div>
+
+    <header class="topbar">
+      <a class="logo" href="#" id="homeButton"><span>✦</span> NEXUS</a>
+      <div class="top-actions">
+        <button id="soundButton" class="icon-button" aria-label="Activar o silenciar sonido">♫</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="menu" class="overlay menu">
+        <div class="menu-copy">
+          <p class="eyebrow">BIENVENIDO AL MULTIVERSO MATEMÁTICO</p>
+          <h1>Juega con las<br><span>leyes del movimiento.</span></h1>
+          <p class="intro">Explora mundos, mide velocidades y áreas usando métodos numéricos.</p>
+          <button id="startButton" class="primary-button">ENTRAR AL NEXUS <b>→</b></button>
+          <div class="menu-foot"><span>03 MUNDOS</span><span>06 MÉTODOS NUMÉRICOS</span><span>Joanna Dennis Zamora Garcia</span></div>
+        </div>
+        <div class="menu-orbit"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit-core">N</div><span class="float-tag tag-a">DERIVADAS</span><span class="float-tag tag-b">INTEGRALES</span></div>
+      </section>
+
+      <section id="hub" class="overlay hub hidden">
+      <div class="hub-heading">
+          <p class="eyebrow">SELECCIONA TU EXPEDICIÓN</p>
+          <h2>Elige un mundo</h2>
+          <p>Completa los mundos para restaurar el núcleo NEXUS.</p>
+      </div>
+
+      <div class="world-cards">
+          <button class="world-card" data-world="chrono">
+              <span class="card-icon">︎⚡︎</span>
+              <small>MUNDO 01</small>
+              <strong>CHRONO RUSH</strong>
+              <span>Mide la velocidad instantánea de un objeto en movimiento.</span>
+              <em>3 métodos de derivación →</em>
+          </button>
+
+          <button class="world-card" data-world="curve">
+              <span class="card-icon">∿</span>
+              <small>MUNDO 02</small>
+              <strong>CURVE BUILDER</strong>
+              <span>Construye curvas y calcula el área bajo ellas.</span>
+              <em>3 métodos de integración →</em>
+          </button>
+
+          <button class="world-card" data-world="survival">
+              <span class="card-icon">◇</span>
+              <small>MUNDO 03</small>
+              <strong>NEXUS SURVIVAL</strong>
+              <span>Combina tus conocimientos en desafíos finales.</span>
+              <em>Desafío combinado →</em>
+          </button>
+      </div>
+
+      <button id="backToMenu" class="text-button">
+          ← Volver al inicio
+      </button>
+  </section>
+
+  <section id="worldPanel" class="overlay world-panel hidden">
+      <button id="backToHub" class="back-button">
+          ← MUNDOS
+      </button>
+
+      <div id="worldContent"></div>
+  </section>
+
+  <section id="results" class="overlay results hidden">
+      <div class="results-content">
+          <h1 id="resultsTitle">🏆 ¡EXCELENTE TRABAJO!</h1>
+
+          <p id="resultsSummary">
+              Has terminado el desafío.
+          </p>
+
+          <div id="resultsList" class="results-list"></div>
+
+          <button id="nextWorldButton" class="action-button">
+              CONTINUAR AL MUNDO 2 →
+          </button>
+
+          <button id="replayButton" class="secondary-button">
+              ↻ VOLVER A INTENTAR
+          </button>
+      </div>
+  </section>
+
+
+    </main>
+    <div id="hud" class="hud hidden">
+      <div><small>EXPEDICIÓN</small><strong id="hudWorld">CHRONO RUSH</strong></div>
+      <div><small>TIEMPO</small><strong id="hudTime">0.00 s</strong></div>
+      <div><small>POSICIÓN</small><strong id="hudPosition">0.00 m</strong></div>
+      <button id="pauseButton" class="icon-button">Ⅱ</button>
+    </div>
+    <div id="toast" class="toast hidden"></div>
+    <div class="crosshair">+</div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

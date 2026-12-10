@@ -1,0 +1,1 @@
+// Controles globales: WASD/flechas para moverse, espacio para saltar, Shift para correr.
