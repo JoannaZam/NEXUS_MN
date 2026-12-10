@@ -1,2 +1,2 @@
-import { defineConfig } from 'vite';
-export default defineConfig({ base: './', server: { host: true } });
+﻿import { defineConfig } from 'vite';
+export default defineConfig({ base: '/NEXUS/', server: { host: true } });
